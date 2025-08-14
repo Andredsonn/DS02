@@ -31,6 +31,14 @@ namespace Aula02RH.Models
             return periodoExperiencia;
         }
 
+        public decimal CalcularDescontoVT(decimal percentual)
+        {
+            decimal desconto = this.Salario * percentual/100;
+            return desconto;
+        }
+
+        
+
 
     }
 }
